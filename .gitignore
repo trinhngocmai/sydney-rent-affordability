@@ -1,0 +1,4 @@
+data/
+*.csv
+*.zip
+.DS_Store
